@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant POS - Modular Structure</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .module-info { background: #f5f5f5; padding: 15px; margin: 10px 0; border-radius: 5px; }
+        .module-info h3 { color: #333; margin-top: 0; }
+        .module-info p { margin: 5px 0; }
+        .file-list { background: #e8f4f8; padding: 10px; border-radius: 3px; }
+        .file-list li { margin: 5px 0; }
+    </style>
+</head>
+<body>
+    <h1>Restaurant POS System - Modular Structure</h1>
+    
+    <div class="module-info">
+        <h3>📁 Separated JavaScript Files</h3>
+        <p>The original <code>script.js</code> file has been separated into the following modules:</p>
+        
+        <div class="file-list">
+            <ul>
+                <li><strong>navigation.js</strong> - Navigation and tab switching functionality</li>
+                <li><strong>table-management.js</strong> - Table system, order panels, and table operations</li>
+                <li><strong>order-management.js</strong> - Order status management and order tracking</li>
+                <li><strong>menu-system.js</strong> - Menu loading from database and item management</li>
+                <li><strong>utilities.js</strong> - Helper functions and notification system</li>
+                <li><strong>billing.js</strong> - PDF generation and bill management</li>
+                <li><strong>main.js</strong> - Main coordinator file (replaces original script.js)</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="module-info">
+        <h3>🔧 How to Use</h3>
+        <p>To use the separated modules in your HTML file, include them in this order:</p>
+        
+        <pre><code>&lt;!-- Include all separated modules --&gt;
+&lt;script src="utilities.js"&gt;&lt;/script&gt;
+&lt;script src="navigation.js"&gt;&lt;/script&gt;
+&lt;script src="table-management.js"&gt;&lt;/script&gt;
+&lt;script src="menu-system.js"&gt;&lt;/script&gt;
+&lt;script src="order-management.js"&gt;&lt;/script&gt;
+&lt;script src="billing.js"&gt;&lt;/script&gt;
+&lt;script src="main.js"&gt;&lt;/script&gt;</code></pre>
+    </div>
+
+    <div class="module-info">
+        <h3>📋 Module Responsibilities</h3>
+        <ul>
+            <li><strong>Navigation:</strong> Handles section switching and tab functionality</li>
+            <li><strong>Table Management:</strong> Manages table states, order panels, and table operations</li>
+            <li><strong>Order Management:</strong> Handles order status updates and order tracking</li>
+            <li><strong>Menu System:</strong> Loads menu from database and manages item additions</li>
+            <li><strong>Utilities:</strong> Provides notification system and helper functions</li>
+            <li><strong>Billing:</strong> Generates PDF bills and handles order details</li>
+        </ul>
+    </div>
+
+    <div class="module-info">
+        <h3>✅ Benefits of Separation</h3>
+        <ul>
+            <li>Better code organization and maintainability</li>
+            <li>Easier debugging and testing</li>
+            <li>Improved code reusability</li>
+            <li>Better separation of concerns</li>
+            <li>Easier to work with in teams</li>
+        </ul>
+    </div>
+
+    <script>
+        // This is just for demonstration - in real usage, include the actual JS files
+        console.log('Restaurant POS System - Modular Structure Example');
+        console.log('Include the separated JS files in your HTML to use the system');
+    </script>
+</body>
+</html>
+
